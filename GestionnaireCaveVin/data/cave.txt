@@ -1,0 +1,3 @@
+Château Margaux;2015;Cabernet Sauvignon;Bordeaux;12
+Domaine de la Romanée-Conti;2018;Pinot Noir;Bourgogne;5
+Château d'Yquem;2010;Sémillon;Bordeaux;3
