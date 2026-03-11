@@ -5,7 +5,7 @@ Il permet d’ajouter, supprimer, rechercher des vins, et sauvegarder la cave da
 
 ## Compilation
 
-Pour compiler le projet (avec g++) :
+Pour compiler le projet (avec C++) :
 
 ```bash
-g++ src/*.cpp -o GestionnaireCaveVin
+C++ src/*.cpp -o GestionnaireCaveVin
